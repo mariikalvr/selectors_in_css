@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой проект</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Использование цветов</h1>
+    </header>
+    
+    <main>
+        <div class="container">
+            <div class="imen_color">
+                <p>Именованные цвета — это предопределённые цветовые значения, которые можно использовать по их названию.</p>
+            </div>
+            <div class="hex">
+                <p>Шестнадцатеричный формат (Hex) задаёт цвет с помощью шестнадцатеричных значений, представляющих красный, зелёный и синий компоненты цвета (RGB).</p>
+            </div>
+            <div class="rgb">
+                <p>Пример использования RGB</p>
+            </div>
+            <div class="hsl">
+                <p>Пример использования HSL</p>
+            </div>
+            <div class="hsla">
+                <p>Пример использования HSLA</p>
+            </div>
+            <div class="transparent">
+                <p>Пример использования transparent</p>
+            </div>
+            <div class="currentColor">
+                <p>Пример использования currentColor</p>
+            </div>
+        </div>
+        <h1>currentColor в CSS</h1>
+
+        <div class="parent">
+            <p>Родительский блок </p>
+            <div class="child">
+                <p>Этот блок наследует цвет границы от родителя через currentColor</p>
+            </div>
+        </div>
+        <div class="elem">
+            <p>В этом примере цвет границы и фона элемента совпадают с цветом текста</p>
+        </div> 
+
+        <button class="button">Использование currentColor в псевдоэлементах</button>
+        
+        <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+           Цвет заливки SVG-иконки совпадает с цветом текста 
+        </div>
+        
+        <div class="text-shadow"> Тени</div>
+
+         <div class="box">Границы и декоративные элементы</div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
